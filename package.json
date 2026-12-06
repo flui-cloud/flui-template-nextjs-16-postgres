@@ -2,7 +2,7 @@
   "name": "flui-template-nextjs-16-postgres",
   "version": "1.0.0",
   "private": true,
-  "description": "Flui demo application \u2014 Next.js 16 template with PostgreSQL, App Router and OpenAPI",
+  "description": "Flui demo application — Next.js 16 template with PostgreSQL, App Router and OpenAPI",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
